@@ -1,4 +1,4 @@
-# adivinha-numero
+# Adivinha-numero
 
 Jogo interativo de adivinhação numérica em C com escolha de dificuldade e repetição de partida. Exercício essencial para aprender lógica de programação, estruturas de repetição, condicionais e entrada de dados.
 
