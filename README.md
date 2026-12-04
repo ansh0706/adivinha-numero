@@ -1,12 +1,11 @@
 # adivinha-numero
 
-Jogo interativo de adivinhação numérica em C com escolha de dificuldade e repetição de partida. Exercício essencial para aprender lógica de programação, estruturas de repetição, condicionais e entrada de dados.
+Jogo interativo de adivinhação em C com escolha de dificuldade, dicas de maior/menor e repetição de partida. Exercício essencial para praticar lógica, loops, condicionais e entrada de dados.
 
-O programa sorteia um número de `1` até o limite da dificuldade escolhida e compara cada palpite com o valor sorteado, indicando se o número secreto é maior ou menor. O jogador vence ao acertar ou perde quando acabam as tentativas; no fim da rodada, vê o número sorteado, o total de tentativas usadas e decide se joga de novo ou encerra.
+Sorteia um número de `1` até o limite do nível escolhido. A cada palpite, indica se o número é maior ou menor até acertar ou esgotar as tentativas; ao fim, exibe o número, o total de tentativas e pergunta se quer jogar de novo.
 
 ## Níveis de dificuldade
 
 * **Fácil:** números de `1` a `5` com até `3` tentativas
 * **Médio:** números de `1` a `20` com até `5` tentativas
 * **Difícil:** números de `1` a `100` com até `10` tentativas
-* **Ajuda:** mostra o intervalo e o limite de tentativas de cada nível antes de jogar
