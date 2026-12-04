@@ -10,9 +10,3 @@ O programa sorteia um número de `1` até o limite da dificuldade escolhida e co
 * **Médio:** números de `1` a `20` com até `5` tentativas
 * **Difícil:** números de `1` a `100` com até `10` tentativas
 * **Ajuda:** mostra o intervalo e o limite de tentativas de cada nível antes de jogar
-
-## Estrutura do código
-
-* **`limpar_tela`:** limpa a tela do terminal (`cls` no Windows e `clear` nos demais sistemas) para manter a saída organizada
-* **`help`:** exibe os níveis disponíveis com seus respectivos intervalos e limites de tentativas
-* **`main`:** controla o fluxo principal do jogo, da escolha da dificuldade e consulta da ajuda até os palpites e a repetição da partida
